@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Vault · Shaquanda 💜</title>
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400;1,700&family=Outfit:wght@300;400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <canvas id="rain"></canvas>
+
+  <nav class="navbar">
+    <div class="nav-brand">S<span>.</span></div>
+    <div class="nav-links">
+      <a href="index.html" class="nav-link">Home</a>
+      <a href="vault.html" class="nav-link active">Vault</a>
+      <a href="music.html" class="nav-link">Music</a>
+      <a href="world.html" class="nav-link">Her World</a>
+    </div>
+    <div class="nav-burger" onclick="toggleMenu()">
+      <i class="fa-solid fa-bars"></i>
+    </div>
+  </nav>
+
+  <div class="mobile-menu" id="mobileMenu">
+    <a href="index.html" onclick="toggleMenu()">Home</a>
+    <a href="vault.html" onclick="toggleMenu()">Vault</a>
+    <a href="music.html" onclick="toggleMenu()">Music</a>
+    <a href="world.html" onclick="toggleMenu()">Her World</a>
+  </div>
+
+  <div class="page-wrapper">
+
+    <div class="page-header">
+      <i class="fa-solid fa-box-archive page-icon"></i>
+      <h1 class="page-title">Memory Vault</h1>
+      <p class="page-sub">your memories, kept safe forever</p>
+    </div>
+
+    <div class="motd-card" id="motdCard" style="display:none">
+      <div class="section-tag"><i class="fa-solid fa-clock-rotate-left"></i> Memory of the Day</div>
+      <div class="motd-title" id="motdTitle"></div>
+      <p class="motd-body" id="motdBody"></p>
+      <span class="motd-time" id="motdTime"></span>
+    </div>
+
+    <div class="grid-two">
+      <div class="glass-card search-card">
+        <label class="section-tag"><i class="fa-solid fa-magnifying-glass"></i> Search</label>
+        <div class="input-wrap">
+          <i class="fa-solid fa-magnifying-glass input-icon"></i>
+          <input id="search" class="field" placeholder="Search memories…" onkeyup="searchMemories()">
+        </div>
+      </div>
+      <div class="glass-card counter-card">
+        <i class="fa-solid fa-layer-group counter-icon"></i>
+        <p id="counter" class="counter-text">0 memories</p>
+      </div>
+    </div>
+
+    <div class="glass-card form-card">
+      <label class="section-tag"><i class="fa-solid fa-feather-pointed"></i> New Memory</label>
+      <div class="input-wrap">
+        <i class="fa-solid fa-bookmark input-icon"></i>
+        <input id="title" class="field" placeholder="Memory title…">
+      </div>
+      <textarea id="text" class="field textarea" placeholder="Write your memory…"></textarea>
+      <div class="mood-picker">
+        <span class="mood-label">How does this memory feel?</span>
+        <div class="mood-options">
+          <button type="button" class="mood-btn" data-mood="happy" onclick="selectMood('happy')">
+            <i class="fa-solid fa-face-smile-beam"></i><span>Happy</span>
+          </button>
+          <button type="button" class="mood-btn" data-mood="soft" onclick="selectMood('soft')">
+            <i class="fa-solid fa-heart"></i><span>Soft</span>
+          </button>
+          <button type="button" class="mood-btn" data-mood="sad" onclick="selectMood('sad')">
+            <i class="fa-solid fa-face-sad-tear"></i><span>Sad</span>
+          </button>
+          <button type="button" class="mood-btn" data-mood="grateful" onclick="selectMood('grateful')">
+            <i class="fa-solid fa-hand-holding-heart"></i><span>Grateful</span>
+          </button>
+        </div>
+      </div>
+      <button class="btn-primary" onclick="addMemory()">
+        <i class="fa-solid fa-floppy-disk"></i> Save Memory
+      </button>
+    </div>
+
+    <div class="timeline-header">
+      <i class="fa-solid fa-timeline"></i>
+      <h2>Timeline</h2>
+    </div>
+
+    <div id="memories" class="memories-grid"></div>
+
+  </div>
+
+  <footer class="site-footer">
+    <p>© <span id="yr"></span> JUNIORX &nbsp;·&nbsp; built with <i class="fa-solid fa-heart footer-heart"></i> for Shaquanda</p>
+  </footer>
+
+  <script src="vault.js"></script>
+</body>
+</html>

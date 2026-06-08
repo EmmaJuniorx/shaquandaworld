@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Shaquanda 💜</title>
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400;1,700&family=Outfit:wght@300;400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="home-body">
+
+  <canvas id="rain"></canvas>
+
+  <nav class="navbar">
+    <div class="nav-brand">S<span>.</span></div>
+    <div class="nav-links">
+      <a href="index.html" class="nav-link active">Home</a>
+      <a href="vault.html" class="nav-link">Vault</a>
+      <a href="music.html" class="nav-link">Music</a>
+      <a href="world.html" class="nav-link">Her World</a>
+    </div>
+    <div class="nav-burger" onclick="toggleMenu()">
+      <i class="fa-solid fa-bars"></i>
+    </div>
+  </nav>
+
+  <div class="mobile-menu" id="mobileMenu">
+    <a href="index.html" onclick="toggleMenu()">Home</a>
+    <a href="vault.html" onclick="toggleMenu()">Vault</a>
+    <a href="music.html" onclick="toggleMenu()">Music</a>
+    <a href="world.html" onclick="toggleMenu()">Her World</a>
+  </div>
+
+  <main class="hero">
+    <div class="hero-content">
+      <p class="hero-eyebrow">this space was made for</p>
+      <h1 class="hero-name" id="heroName"></h1>
+      <p class="hero-sub">you are loved, you are seen, you are everything 💜</p>
+      <div class="hero-btns">
+        <a href="vault.html" class="btn-primary">Open Vault <i class="fa-solid fa-arrow-right"></i></a>
+        <a href="music.html" class="btn-ghost">Play Music <i class="fa-solid fa-music"></i></a>
+      </div>
+    </div>
+
+    <div class="hero-cards">
+      <div class="float-card fc1">
+        <i class="fa-solid fa-gem"></i>
+        <span>Jewelry girl</span>
+      </div>
+      <div class="float-card fc2">
+        <i class="fa-solid fa-cloud-rain"></i>
+        <span>Rain lover</span>
+      </div>
+      <div class="float-card fc3">
+        <i class="fa-solid fa-pencil"></i>
+        <span>Sketch soul</span>
+      </div>
+      <div class="float-card fc4">
+        <i class="fa-solid fa-utensils"></i>
+        <span>Foodie</span>
+      </div>
+    </div>
+  </main>
+
+  <section class="daily-wrap">
+    <div class="daily-card">
+      <div class="daily-tag"><i class="fa-solid fa-sparkles"></i> Today's message for you</div>
+      <p id="dailyMsg" class="daily-text"></p>
+    </div>
+  </section>
+
+  <footer class="site-footer">
+    <p>© <span id="yr"></span> JUNIORX &nbsp;·&nbsp; built with <i class="fa-solid fa-heart footer-heart"></i> for Shaquanda</p>
+  </footer>
+
+  <script src="home.js"></script>
+</body>
+</html>

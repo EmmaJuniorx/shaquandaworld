@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Her World · Shaquanda 💜</title>
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400;1,700&family=Outfit:wght@300;400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <canvas id="rain"></canvas>
+
+  <nav class="navbar">
+    <div class="nav-brand">S<span>.</span></div>
+    <div class="nav-links">
+      <a href="index.html" class="nav-link">Home</a>
+      <a href="vault.html" class="nav-link">Vault</a>
+      <a href="music.html" class="nav-link">Music</a>
+      <a href="world.html" class="nav-link active">Her World</a>
+    </div>
+    <div class="nav-burger" onclick="toggleMenu()">
+      <i class="fa-solid fa-bars"></i>
+    </div>
+  </nav>
+
+  <div class="mobile-menu" id="mobileMenu">
+    <a href="index.html" onclick="toggleMenu()">Home</a>
+    <a href="vault.html" onclick="toggleMenu()">Vault</a>
+    <a href="music.html" onclick="toggleMenu()">Music</a>
+    <a href="world.html" onclick="toggleMenu()">Her World</a>
+  </div>
+
+  <div class="page-wrapper">
+
+    <div class="page-header">
+      <i class="fa-solid fa-globe page-icon"></i>
+      <h1 class="page-title">Her World</h1>
+      <p class="page-sub">everything that makes her, her</p>
+    </div>
+
+    <div class="world-grid">
+
+      <div class="glass-card world-card">
+        <div class="world-card-icon"><i class="fa-solid fa-face-smile-beam"></i></div>
+        <label class="world-label">Current mood</label>
+        <input class="world-input" id="mood" placeholder="How are you feeling today?">
+        <button class="world-save-btn" onclick="saveWorld('mood')"><i class="fa-solid fa-check"></i></button>
+      </div>
+
+      <div class="glass-card world-card">
+        <div class="world-card-icon"><i class="fa-solid fa-fire"></i></div>
+        <label class="world-label">Current obsession</label>
+        <input class="world-input" id="obsession" placeholder="What are you into right now?">
+        <button class="world-save-btn" onclick="saveWorld('obsession')"><i class="fa-solid fa-check"></i></button>
+      </div>
+
+      <div class="glass-card world-card">
+        <div class="world-card-icon"><i class="fa-solid fa-utensils"></i></div>
+        <label class="world-label">Fav food right now</label>
+        <input class="world-input" id="food" placeholder="What are you craving?">
+        <button class="world-save-btn" onclick="saveWorld('food')"><i class="fa-solid fa-check"></i></button>
+      </div>
+
+      <div class="glass-card world-card">
+        <div class="world-card-icon"><i class="fa-solid fa-gem"></i></div>
+        <label class="world-label">Jewelry of the moment</label>
+        <input class="world-input" id="jewelry" placeholder="What piece are you loving?">
+        <button class="world-save-btn" onclick="saveWorld('jewelry')"><i class="fa-solid fa-check"></i></button>
+      </div>
+
+      <div class="glass-card world-card">
+        <div class="world-card-icon"><i class="fa-solid fa-pencil"></i></div>
+        <label class="world-label">Last thing she sketched</label>
+        <input class="world-input" id="sketch" placeholder="What did you draw?">
+        <button class="world-save-btn" onclick="saveWorld('sketch')"><i class="fa-solid fa-check"></i></button>
+      </div>
+
+      <div class="glass-card world-card">
+        <div class="world-card-icon"><i class="fa-solid fa-cloud-rain"></i></div>
+        <label class="world-label">Rain thought</label>
+        <input class="world-input" id="rain" placeholder="What do you think about when it rains?">
+        <button class="world-save-btn" onclick="saveWorld('rain')"><i class="fa-solid fa-check"></i></button>
+      </div>
+
+      <div class="glass-card world-card">
+        <div class="world-card-icon"><i class="fa-solid fa-star"></i></div>
+        <label class="world-label">One word for today</label>
+        <input class="world-input" id="word" placeholder="Just one word…">
+        <button class="world-save-btn" onclick="saveWorld('word')"><i class="fa-solid fa-check"></i></button>
+      </div>
+
+      <div class="glass-card world-card">
+        <div class="world-card-icon"><i class="fa-solid fa-heart"></i></div>
+        <label class="world-label">Something she loves</label>
+        <input class="world-input" id="love" placeholder="What are you loving lately?">
+        <button class="world-save-btn" onclick="saveWorld('love')"><i class="fa-solid fa-check"></i></button>
+      </div>
+
+    </div>
+
+  </div>
+
+  <footer class="site-footer">
+    <p>© <span id="yr"></span> JUNIORX &nbsp;·&nbsp; built with <i class="fa-solid fa-heart footer-heart"></i> for Shaquanda</p>
+  </footer>
+
+  <script src="world.js"></script>
+</body>
+</html>
